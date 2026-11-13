@@ -2288,6 +2288,60 @@
         "displayName": "Greenbayg Fan LED Light Box Sign"
       },
       {
+        "name": "GameDayLambeau",
+        "file": "Sports/GameDayLambeau.3mf",
+        "media": [
+          "Sports/Media/GameDayLambeau/img_01.jpg",
+          "Sports/Media/GameDayLambeau/img_02.jpg",
+          "Sports/Media/GameDayLambeau/img_03.jpg",
+          "Sports/Media/GameDayLambeau/img_04.jpg",
+          "Sports/Media/GameDayLambeau/img_05.jpg",
+          "Sports/Media/GameDayLambeau/GameDay Lambeau video.mp4"
+        ],
+        "displayName": "Game Day Lambeau Fan LED Light Box Sign",
+        "description": "Bring game-day energy into your fan cave with this handcrafted Lambeau Field LED light box. The bright green-and-gold stadium artwork, helmet centerpiece, color-changing LEDs, and remote-controlled effects make it a standout display for football season."
+      },
+      {
+        "name": "PackersLove",
+        "file": "Sports/PackersLove.3mf",
+        "media": [
+          "Sports/Media/PackersLove/img_01.jpg",
+          "Sports/Media/PackersLove/img_02.jpg",
+          "Sports/Media/PackersLove/img_03.jpg",
+          "Sports/Media/PackersLove/img_04.jpg"
+        ],
+        "displayName": "Jordan Love Lambeau Fan LED Light Box Sign",
+        "description": "Celebrate number 10 and game day at Lambeau with this handcrafted Jordan Love fan LED light box. Bold green-and-gold artwork, a detailed stadium scene, color-changing LEDs, and remote-controlled effects make it a centerpiece for any Wisconsin football fan cave."
+      },
+      {
+        "name": "JakeBauers",
+        "file": "Sports/Jakebauers.3mf",
+        "media": [
+          "Sports/Media/JakeBauers/img_01.jpg",
+          "Sports/Media/JakeBauers/img_02.jpg",
+          "Sports/Media/JakeBauers/img_03.jpg",
+          "Sports/Media/JakeBauers/img_04.jpg",
+          "Sports/Media/JakeBauers/img_05.jpg",
+          "Sports/Media/JakeBauers/video.mp4"
+        ],
+        "displayName": "Jake Bauers Championship Fan LED Light Box Sign",
+        "description": "Celebrate Milwaukee baseball with this handcrafted Jake Bauers championship fan LED light box. The bold navy, gold, and white artwork highlights number 9, an MVP-style badge, and a championship design, all illuminated with color-changing LEDs and remote-controlled effects."
+      },
+      {
+        "name": "AbnerUribeChamp",
+        "file": "Sports/AbnerUribeChamp.3mf",
+        "media": [
+          "Sports/Media/AbnerUribeChamp/img_01.jpg",
+          "Sports/Media/AbnerUribeChamp/img_02.jpg",
+          "Sports/Media/AbnerUribeChamp/img_03.jpg",
+          "Sports/Media/AbnerUribeChamp/img_04.jpg",
+          "Sports/Media/AbnerUribeChamp/img_05.jpg",
+          "Sports/Media/AbnerUribeChamp/video.mp4"
+        ],
+        "displayName": "Abner Uribe Championship Fan LED Light Box Sign",
+        "description": "Bring Milwaukee baseball energy home with this handcrafted Abner Uribe championship fan LED light box. The vivid blue, gold, and white number 45 design glows with color-changing LEDs and remote-controlled effects for a striking game-room or fan-cave display."
+      },
+      {
         "name": "HaroRacing",
         "file": "Sports/HaroRacing.3mf",
         "media": [
