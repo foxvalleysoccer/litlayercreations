@@ -60,6 +60,7 @@
       },
       {
         "name": "challengerRT",
+        "coverImage": "Automotive/media/challengerRT/e3bdd231-991.jpg",
         "file": "Automotive/challengerRT.3mf",
         "media": [
           "Automotive/media/challengerRT/0e353384-994.jpg",
@@ -98,8 +99,12 @@
         "name": "ChevyBowTieBigger red",
         "file": "Automotive/ChevyBowTieBigger red.3mf",
         "media": [
-          "Automotive/media/ChevyBowTieBigger red/3mf-preview.png"
+          "Automotive/media/ChevyBowTieBigger red/print-20260715_140807.jpg",
+          "Automotive/media/ChevyBowTieBigger red/print-20260715_140816.jpg",
+          "Automotive/media/ChevyBowTieBigger red/print-20260715_140823.jpg",
+          "Automotive/media/ChevyBowTieBigger red/print-20260715_140830.jpg"
         ],
+        "coverImage": "Automotive/media/ChevyBowTieBigger red/print-20260715_140816.jpg",
         "displayName": "Red Chevy Bowtie Garage LED Light Box Sign"
       },
       {
@@ -158,6 +163,7 @@
       },
       {
         "name": "Corvette",
+        "coverImage": "Automotive/media/Corvette/img_04.jpg",
         "file": "Automotive/Corvette.3mf",
         "media": [
           "Automotive/media/Corvette/3mf-preview.png",
@@ -201,6 +207,7 @@
       },
       {
         "name": "F1",
+        "coverImage": "Automotive/media/F1/img_01.jpg",
         "file": "Automotive/F1.3mf",
         "media": [
           "Automotive/media/F1/img_01.jpg",
@@ -214,12 +221,18 @@
         "name": "FerrariRacing",
         "file": "Automotive/FerrariRacing.3mf",
         "media": [
-          "Automotive/media/FerrariRacing/3mf-preview.png"
+          "Automotive/media/FerrariRacing/print-20260519_161429.jpg",
+          "Automotive/media/FerrariRacing/print-20260519_161432.jpg",
+          "Automotive/media/FerrariRacing/print-20260519_161438.jpg",
+          "Automotive/media/FerrariRacing/print-20260519_161447.jpg",
+          "Automotive/media/FerrariRacing/print-20260519_161453.jpg"
         ],
+        "coverImage": "Automotive/media/FerrariRacing/print-20260519_161432.jpg",
         "displayName": "Ferrari Racing Garage LED Light Box Sign"
       },
       {
         "name": "FireBird",
+        "holdFromStore": true,
         "file": "Automotive/FireBird.3mf",
         "media": [
           "Automotive/media/FireBird/3mf-preview.png",
@@ -229,6 +242,7 @@
       },
       {
         "name": "Ford Logo",
+        "holdFromStore": true,
         "file": "Automotive/Ford Logo.3mf",
         "media": [
           "Automotive/media/Ford Logo/3mf-preview.png",
@@ -252,6 +266,7 @@
       },
       {
         "name": "Ford Motor Sport Light",
+        "coverImage": "Automotive/media/Ford Motor Sport Light/5498e84c-697a-409a-a8a5-89bd8ff1c56b.jpg",
         "file": "Automotive/Ford Motor Sport Light.3mf",
         "media": [
           "Automotive/media/Ford Motor Sport Light/3mf-preview.png",
@@ -270,8 +285,14 @@
         "name": "GM_retro",
         "file": "Automotive/GM_retro.3mf",
         "media": [
-          "Automotive/media/GM_retro/3mf-preview.png"
+          "Automotive/media/GM_retro/print-20260623_204050.jpg",
+          "Automotive/media/GM_retro/print-20260623_204055.jpg",
+          "Automotive/media/GM_retro/print-20260623_204101.jpg",
+          "Automotive/media/GM_retro/print-20260623_204108.jpg",
+          "Automotive/media/GM_retro/print-20260623_204113.jpg",
+          "Automotive/media/GM_retro/print-20260623_204118.jpg"
         ],
+        "coverImage": "Automotive/media/GM_retro/print-20260623_204055.jpg",
         "displayName": "GM Retro Garage LED Light Box Sign"
       },
       {
@@ -304,6 +325,7 @@
       },
       {
         "name": "HarleyColored",
+        "coverImage": "Automotive/media/HarleyColored/img_05.jpg",
         "file": "Automotive/HarleyColored.3mf",
         "media": [
           "Automotive/media/HarleyColored/3mf-preview.png",
@@ -334,6 +356,7 @@
       },
       {
         "name": "Hell Cat",
+        "coverImage": "Automotive/media/Hell Cat/helcat_Light (4).jpg",
         "file": "Automotive/Hell Cat.3mf",
         "media": [
           "Automotive/media/Hell Cat/3mf-preview.png",
@@ -370,7 +393,7 @@
       },
       {
         "name": "Low Rider",
-        "file": "Automotive/Low Rider.3mf",
+        "file": "Automotive/LowRider.3mf",
         "media": [
           "Automotive/media/Low Rider/3mf-preview.png",
           "Automotive/media/Low Rider/ead4453b-dfc2-4972-850f-ca9506f3604f.mp4",
@@ -419,7 +442,7 @@
       },
       {
         "name": "Mopar Blue",
-        "file": "Automotive/Mopar Blue.3mf",
+        "file": "Automotive/MoparBLue.3mf",
         "media": [
           "Automotive/media/Mopar Blue/3mf-preview.png",
           "Automotive/media/Mopar Blue/garage Car Light (1).jpg",
@@ -451,6 +474,7 @@
       },
       {
         "name": "Mopar Diagnol",
+        "holdFromStore": true,
         "file": "Automotive/Mopar Diagnol.3mf",
         "media": [
           "Automotive/media/Mopar Diagnol/3mf-preview.png",
@@ -473,6 +497,7 @@
       },
       {
         "name": "MOPAR Red",
+        "holdFromStore": true,
         "file": "Automotive/MOPAR Red.3mf",
         "media": [
           "Automotive/media/MOPAR Red/3mf-preview.png",
@@ -501,6 +526,7 @@
       },
       {
         "name": "Pontiac",
+        "holdFromStore": true,
         "file": "Automotive/Pontiac.3mf",
         "media": [
           "Automotive/media/Pontiac/3mf-preview.png",
@@ -568,6 +594,36 @@
         "displayName": "Scat Pack Garage LED Light Box Sign"
       },
       {
+
+        "name": "Grave Digger",
+        "file": "Automotive/GraveDigger.3mf",
+        "displayName": "Grave Digger Monster Truck LED Light Box",
+        "price": 30,
+        "sizeInches": 9.8,
+        "description": "A 3D-printed LED light box with the Grave Digger monster truck artwork. The photos show the illuminated face, side profile, and back.",
+        "media": [
+          "Automotive/media/GraveDigger/grave-digger-01-front.jpg",
+          "Automotive/media/GraveDigger/grave-digger-02-angle.jpg",
+          "Automotive/media/GraveDigger/grave-digger-03-opposite-angle.jpg",
+          "Automotive/media/GraveDigger/grave-digger-04-front-low-light.jpg",
+          "Automotive/media/GraveDigger/grave-digger-05-back.jpg"
+        ]
+      },
+      {
+        "name": "Snoopy Chevy",
+        "file": "Automotive/SnoopyChevy.3mf",
+        "displayName": "Snoopy Chevy LED Light Box",
+        "price": 30,
+        "sizeInches": 10.1,
+        "media": [
+          "Automotive/media/Snoopy Chevy/img_01.jpg",
+          "Automotive/media/Snoopy Chevy/img_02.jpg",
+          "Automotive/media/Snoopy Chevy/img_03.jpg",
+          "Automotive/media/Snoopy Chevy/img_04.jpg",
+          "Automotive/media/Snoopy Chevy/img_05.jpg"
+        ]
+      },
+      {
         "name": "Shelby_Carrol",
         "file": "Automotive/Shelby_Carrol.3mf",
         "media": [
@@ -613,6 +669,7 @@
       },
       {
         "name": "SnoopAMG",
+        "coverImage": "Automotive/media/SnoopAMG/img_01.jpg",
         "file": "Automotive/SnoopAMG.3mf",
         "media": [
           "Automotive/media/SnoopAMG/3mf-preview.png",
@@ -626,6 +683,7 @@
       },
       {
         "name": "SS Camaro",
+        "holdFromStore": true,
         "file": "Automotive/SS Camaro.3mf",
         "media": [
           "Automotive/media/SS Camaro/3mf-preview.png",
@@ -656,12 +714,45 @@
       },
       {
         "name": "Wolkswagon",
+        "holdFromStore": true,
         "file": "Automotive/Wolkswagon.3mf",
         "media": [
           "Automotive/media/Wolkswagon/3mf-preview.png",
           "Automotive/media/Wolkswagon/619870090_1586459612692219_9138325595889573873_n.png"
         ],
         "displayName": "Wolkswagon Garage LED Light Box Sign"
+      }
+    ]
+  },
+  {
+    "category": "Beer & Liquor",
+    "items": [
+      {
+        "name": "Hamms Bear",
+        "file": "Beer_Liquor/hams.3mf",
+        "displayName": "Hamm's Bear LED Light Box",
+        "price": 30,
+        "sizeInches": 9.8,
+        "media": [
+          "Beer_Liquor/Media/hams/hams-01-front.jpg",
+          "Beer_Liquor/Media/hams/hams-02-angle.jpg",
+          "Beer_Liquor/Media/hams/hams-03-opposite-angle.jpg",
+          "Beer_Liquor/Media/hams/hams-04-back.jpg"
+        ]
+      },
+      {
+        "name": "Hamms Outdoorsman and Bear",
+        "file": "Beer_Liquor/Hams_Bear.3mf",
+        "displayName": "Hamm's Outdoorsman and Bear LED Light Box",
+        "price": 30,
+        "sizeInches": 9.7,
+        "description": "A freestanding Hamm's LED light box with an outdoorsman and bear illustration, about 9.7 inches wide. USB powered with a remote for changing the LED colors. Made to order in Neenah, Wisconsin.",
+        "media": [
+          "Beer_Liquor/Media/Hams_Bear/hamms-outdoorsman-01-front.jpg",
+          "Beer_Liquor/Media/Hams_Bear/hamms-outdoorsman-02-angle.jpg",
+          "Beer_Liquor/Media/Hams_Bear/hamms-outdoorsman-03-opposite-angle.jpg",
+          "Beer_Liquor/Media/Hams_Bear/hamms-outdoorsman-04-back.jpg"
+        ]
       }
     ]
   },
@@ -753,6 +844,21 @@
           "Christmas/Media/Frosty The Snowman/FrostyTheSnowman_225_frosty.mp4"
         ],
         "displayName": "Frosty the Snowman Christmas LED Light Box Decor"
+      },
+      {
+        "name": "Big Grinch",
+        "file": "Christmas/Grinch_A2l.3mf",
+        "displayName": "Big Grinch 12-Inch LED Light Box",
+        "price": 40,
+        "sizeInches": 12.4,
+        "description": "A large 3D-printed Christmas light box with the Grinch in a Santa hat above bold red lettering. The illuminated face and red-and-green side bands stand out from both angles. About 12.4 inches at the largest dimension.",
+        "media": [
+          "Christmas/Media/BigGrinch/big-grinch-01-front.jpg",
+          "Christmas/Media/BigGrinch/big-grinch-02-left-angle.jpg",
+          "Christmas/Media/BigGrinch/big-grinch-03-right-angle.jpg",
+          "Christmas/Media/BigGrinch/big-grinch-04-front-low-light.jpg",
+          "Christmas/Media/BigGrinch/big-grinch-05-back.jpg"
+        ]
       },
       {
         "name": "Grinch",
@@ -851,6 +957,7 @@
       },
       {
         "name": "Snowman Family lg",
+        "coverImage": "Christmas/Media/Snowman Family lg/a754bde4-f877-48c2-aee8-6bba090c8fad.jpg",
         "file": "Christmas/Snowman Family lg.3mf",
         "media": [
           "Christmas/Media/Snowman Family lg/3mf-preview.png",
@@ -924,6 +1031,7 @@
       {
         "name": "Clown",
         "file": "CustomRequests/Clown.3mf",
+        "coverImage": "CustomRequests/Media/Clown/BloodyKlown_img_01.jpg",
         "media": [
           "CustomRequests/Media/Clown/3mf-preview.png",
           "CustomRequests/Media/Clown/BloodyKlown_img_01.jpg",
@@ -1223,6 +1331,94 @@
     "category": "halloween",
     "items": [
       {
+        "name": "Goofy Skeleton Coffin",
+        "file": "halloween/GoofySkeleton Coffin.3mf",
+        "displayName": "Goofy Skeleton Coffin LED Light Box",
+        "price": 30,
+        "sizeInches": 9.8,
+        "media": [
+          "halloween/media/GoofySkeleton Coffin/chat_asset_40.jpg",
+          "halloween/media/GoofySkeleton Coffin/chat_asset_41.jpg",
+          "halloween/media/GoofySkeleton Coffin/chat_asset_42.jpg",
+          "halloween/media/GoofySkeleton Coffin/chat_asset_43.jpg"
+        ]
+      },
+      {
+        "name": "Gothic Girl",
+        "file": "halloween/Gothic Girl.3mf",
+        "displayName": "Gothic Girl LED Light Box",
+        "price": 30,
+        "sizeInches": 9,
+        "media": [
+          "halloween/media/Gothic Girl/598030234_884598043996962_3364829823640586517_n.jpg",
+          "halloween/media/Gothic Girl/598604865_2237367483340209_3760083445690681422_n.jpg",
+          "halloween/media/Gothic Girl/598927605_25368417466173202_6062222253690689500_n.jpg",
+          "halloween/media/Gothic Girl/599255675_1411106457117095_7028909542648996908_n.jpg"
+        ]
+      },
+      {
+        "name": "Halloween Scene",
+        "file": "halloween/Halloween Scene.3mf",
+        "displayName": "Halloween Scene LED Light Box",
+        "price": 30,
+        "sizeInches": 8,
+        "media": [
+          "halloween/media/Halloween Scene/78a90868-32fb-4749-b407-decb44af1a20.jpg",
+          "halloween/media/Halloween Scene/9d3995c9-c2f1-4104-a790-b4a9ea7057bd.jpg",
+          "halloween/media/Halloween Scene/e4dd8b7b-9055-422f-bc02-eb65360a89bb.jpg"
+        ]
+      },
+      {
+        "name": "Pumpkin Witch",
+        "file": "halloween/Pumpkin Witch.3mf",
+        "displayName": "Pumpkin Witch LED Light Box",
+        "price": 30,
+        "sizeInches": 9,
+        "media": [
+          "halloween/media/Pumpkin Witch/33440b96-cd3f-43d4-b5c2-ebcddd885677.jpg",
+          "halloween/media/Pumpkin Witch/589f0b7c-cc5e-4372-a7be-3cfeb3949c29.jpg",
+          "halloween/media/Pumpkin Witch/71ffe52a-fd0a-4333-958b-0dd42ca63a55.jpg"
+        ]
+      },
+      {
+        "name": "Pumpkin",
+        "file": "halloween/Pumpkin.3mf",
+        "displayName": "Pumpkin LED Light Box",
+        "price": 30,
+        "sizeInches": 7.6,
+        "media": [
+          "halloween/media/Pumpkin/e1bbe4e1-0644-498a-a143-77af8022bd0b.jpg",
+          "halloween/media/Pumpkin/f2ff3be7-9223-4bf6-9763-dc9bc72cdf2a.jpg"
+        ]
+      },
+      {
+        "name": "Scary Cat Coffin",
+        "coverImage": "halloween/media/Scarry Cat Coffin/img_05.jpg",
+        "file": "halloween/Scarry Cat Coffin.3mf",
+        "displayName": "Scary Cat Coffin LED Light Box",
+        "price": 30,
+        "sizeInches": 9.8,
+        "media": [
+          "halloween/media/Scarry Cat Coffin/img_01.jpg",
+          "halloween/media/Scarry Cat Coffin/img_02.jpg",
+          "halloween/media/Scarry Cat Coffin/img_03.jpg",
+          "halloween/media/Scarry Cat Coffin/img_04.jpg",
+          "halloween/media/Scarry Cat Coffin/img_05.jpg"
+        ]
+      },
+      {
+        "name": "Vamp Dog",
+        "file": "halloween/Vamp Dog.3mf",
+        "displayName": "Vampire Dog LED Light Box",
+        "price": 30,
+        "sizeInches": 8,
+        "media": [
+          "halloween/media/Vamp Dog/0299fbbe-e4f8-4c74-957e-f319f9c2b8c9.jpg",
+          "halloween/media/Vamp Dog/3b67c40f-4349-4a2d-b0bf-ab5a27f7b11b.jpg",
+          "halloween/media/Vamp Dog/561747440_1178600077491053_2319215041396415776_n.jpg"
+        ]
+      },
+      {
         "name": "Chucky",
         "file": "halloween/ChuckyDoll.3mf",
         "media": [
@@ -1258,14 +1454,12 @@
         "name": "Cat Coffin",
         "file": "halloween/Cat Coffin.3mf",
         "media": [
-          "halloween/media/Cat Coffin/3mf-preview.png",
           "halloween/media/Cat Coffin/8334fc44-bede-40e5-9935-a62415b90fcd.jpg",
-          "halloween/media/Cat Coffin/CatCoffin_225Tall_8334fc44-bede-40e5-9935-a62415b90fcd.jpg",
-          "halloween/media/Cat Coffin/img_01.jpg",
-          "halloween/media/Cat Coffin/img_02.jpg",
-          "halloween/media/Cat Coffin/img_03.jpg",
-          "halloween/media/Cat Coffin/img_04.jpg",
-          "halloween/media/Cat Coffin/img_05.jpg"
+          "halloween/media/Cat Coffin/chat_asset_25.jpg",
+          "halloween/media/Cat Coffin/chat_asset_26.jpg",
+          "halloween/media/Cat Coffin/chat_asset_27.jpg",
+          "halloween/media/Cat Coffin/chat_asset_28.jpg",
+          "halloween/media/Cat Coffin/Cat Coffin video.mp4"
         ],
         "displayName": "Cat Coffin Halloween LED Light Box Decor"
       },
@@ -1422,6 +1616,7 @@
       },
       {
         "name": "BillyClownSaw",
+        "coverImage": "Pop Culture/media/BillyClownSaw/clown_front_1.jpg",
         "file": "Pop Culture/BillyClownSaw.3mf",
         "media": [
           "Pop Culture/media/BillyClownSaw/3mf-preview.png",
@@ -1563,6 +1758,7 @@
       },
       {
         "name": "Jurassic Park (1)",
+        "coverImage": "Pop Culture/media/Jurassic Park (1)/jurassic_park_front_1.jpg",
         "file": "Pop Culture/Jurassic Park (1).3mf",
         "media": [
           "Pop Culture/media/Jurassic Park (1)/3mf-preview.png",
@@ -1575,6 +1771,7 @@
       },
       {
         "name": "JurassicPark",
+        "coverImage": "Pop Culture/media/JurassicPark/img_03.jpg",
         "file": "Pop Culture/JurassicPark.3mf",
         "media": [
           "Pop Culture/media/JurassicPark/3mf-preview.png",
@@ -1600,6 +1797,7 @@
       },
       {
         "name": "Killer Klowns",
+        "coverImage": "Pop Culture/media/Killer Klowns/img_01.jpg",
         "file": "Pop Culture/Killer Klowns.3mf",
         "media": [
           "Pop Culture/media/Killer Klowns/3mf-preview.png",
@@ -1718,6 +1916,7 @@
       },
       {
         "name": "Mini Trucking",
+        "coverImage": "Pop Culture/media/Mini Trucking/mini_trucking_front_1.jpg",
         "file": "Pop Culture/Mini Trucking.3mf",
         "media": [
           "Pop Culture/media/Mini Trucking/3mf-preview.png",
@@ -1862,6 +2061,7 @@
       },
       {
         "name": "Sonic",
+        "coverImage": "Pop Culture/media/Sonic/img_01.jpg",
         "file": "Pop Culture/Sonic.3mf",
         "media": [
           "Pop Culture/media/Sonic/3mf-preview.png",
@@ -1899,6 +2099,7 @@
       },
       {
         "name": "Spiderman Face",
+        "coverImage": "Pop Culture/media/Spiderman Face/spiderman_face_front_1.jpg",
         "file": "Pop Culture/Spiderman Face.3mf",
         "media": [
           "Pop Culture/media/Spiderman Face/3mf-preview.png",
@@ -2008,6 +2209,7 @@
       },
       {
         "name": "Tales From The Crypt Default",
+        "holdFromStore": true,
         "file": "Pop Culture/Tales From The Crypt Default.3mf",
         "media": [
           "Pop Culture/media/Tales From The Crypt Default/38e69ff9-93d4-425e-87ef-f9ae4bc48191.jpg",
@@ -2031,6 +2233,47 @@
         "displayName": "Teenage Muntant Ninja Turtles LED Light Box Sign"
       },
       {
+        "name": "Boba Fett",
+        "file": "Pop Culture/bubaFett.3mf",
+        "displayName": "Boba Fett LED Light Box",
+        "price": 30,
+        "sizeInches": 9.4,
+        "description": "A portrait-style Boba Fett LED light box with green armor against a red backdrop. About 9.4 inches tall, USB powered, and made to order in Neenah, Wisconsin.",
+        "media": [
+          "Pop Culture/media/Boba Fett/boba-fett-01-front.jpg",
+          "Pop Culture/media/Boba Fett/boba-fett-02-angle.jpg",
+          "Pop Culture/media/Boba Fett/boba-fett-03-opposite-angle.jpg",
+          "Pop Culture/media/Boba Fett/boba-fett-04-front-alternate.jpg",
+          "Pop Culture/media/Boba Fett/boba-fett-05-back.jpg"
+        ]
+      },
+      {
+        "name": "PlayStation 2",
+        "file": "Pop Culture/Playstation2.3mf",
+        "displayName": "PlayStation 2 LED Light Box",
+        "price": 30,
+        "sizeInches": 9.5,
+        "description": "A multicolor PlayStation 2 LED light box for a gaming shelf or desk, about 9.5 inches at the largest dimension. USB powered with a remote for changing colors. Made to order in Neenah, Wisconsin.",
+        "media": [
+          "Pop Culture/media/Playstation2/playstation2-01-front.jpg",
+          "Pop Culture/media/Playstation2/playstation2-02-lit.jpg",
+          "Pop Culture/media/Playstation2/Playstation2 video.mp4"
+        ]
+      },
+      {
+        "name": "Super Mario and Luigi",
+        "file": "Pop Culture/SuperMarioNLuigi.3mf",
+        "displayName": "Super Mario and Luigi LED Light Box",
+        "price": 30,
+        "sizeInches": 9.6,
+        "media": [
+          "Pop Culture/media/SuperMarioNLuigi/img_01.jpg",
+          "Pop Culture/media/SuperMarioNLuigi/img_02.jpg",
+          "Pop Culture/media/SuperMarioNLuigi/img_03.jpg",
+          "Pop Culture/media/SuperMarioNLuigi/img_04.jpg"
+        ]
+      },
+      {
         "name": "The Mystery Machine",
         "file": "Pop Culture/The Mystery Machine.3mf",
         "media": [
@@ -2047,6 +2290,7 @@
       },
       {
         "name": "The Simpsons Light",
+        "coverImage": "Pop Culture/media/The Simpsons Light/6765582a-5b76-4892-9fd4-d0dccd889436.jpg",
         "file": "Pop Culture/The Simpsons Light.3mf",
         "media": [
           "Pop Culture/media/The Simpsons Light/23fa5407-024a-48eb-9445-990495a1f8cb.mp4",
@@ -2242,6 +2486,7 @@
       },
       {
         "name": "Cowboy Joe",
+        "holdFromStore": true,
         "file": "Sports/Cowboy Joe.3mf",
         "media": [
           "Sports/Media/Cowboy Joe/img_01.jpg",
@@ -2254,6 +2499,7 @@
       },
       {
         "name": "FIFIWorldCup",
+        "coverImage": "Sports/Media/FIFIWorldCup/img_03.jpg",
         "file": "Sports/FIFIWorldCup.3mf",
         "media": [
           "Sports/Media/FIFIWorldCup/3mf-preview.png",
@@ -2317,25 +2563,40 @@
         "name": "JakeBauers",
         "file": "Sports/Jakebauers.3mf",
         "media": [
-          "Sports/Media/JakeBauers/img_01.jpg",
-          "Sports/Media/JakeBauers/img_02.jpg",
-          "Sports/Media/JakeBauers/img_03.jpg",
-          "Sports/Media/JakeBauers/img_04.jpg",
-          "Sports/Media/JakeBauers/img_05.jpg",
+          "Sports/Media/JakeBauers/bauers-mvp-01-front.jpg",
+          "Sports/Media/JakeBauers/bauers-mvp-02-angle.jpg",
+          "Sports/Media/JakeBauers/bauers-mvp-03-opposite-angle.jpg",
+          "Sports/Media/JakeBauers/bauers-mvp-04-front-low-light.jpg",
+          "Sports/Media/JakeBauers/bauers-mvp-05-front-unlit.jpg",
+          "Sports/Media/JakeBauers/bauers-mvp-06-back.jpg",
           "Sports/Media/JakeBauers/video.mp4"
         ],
         "displayName": "Jake Bauers Championship Fan LED Light Box Sign",
         "description": "Celebrate Milwaukee baseball with this handcrafted Jake Bauers championship fan LED light box. The bold navy, gold, and white artwork highlights number 9, an MVP-style badge, and a championship design, all illuminated with color-changing LEDs and remote-controlled effects."
       },
       {
+
+        "name": "Jackson Chourio Brewers",
+        "file": "Sports/JacksonChourio.3mf",
+        "displayName": "Jackson Chourio Brewers Fan LED Light Box",
+        "price": 30,
+        "sizeInches": 9.8,
+        "description": "A 3D-printed LED light box with Jackson Chourio batting in Milwaukee colors. The design includes a fantasy 2026 championship graphic.",
+        "media": [
+          "Sports/Media/JacksonChourio/chourio-01-front.jpg",
+          "Sports/Media/JacksonChourio/chourio-02-front-low-light.jpg",
+          "Sports/Media/JacksonChourio/chourio-03-angle.jpg",
+          "Sports/Media/JacksonChourio/chourio-04-opposite-angle.jpg"
+        ]
+      },
+      {
         "name": "AbnerUribeChamp",
         "file": "Sports/AbnerUribeChamp.3mf",
         "media": [
-          "Sports/Media/AbnerUribeChamp/img_01.jpg",
-          "Sports/Media/AbnerUribeChamp/img_02.jpg",
-          "Sports/Media/AbnerUribeChamp/img_03.jpg",
-          "Sports/Media/AbnerUribeChamp/img_04.jpg",
-          "Sports/Media/AbnerUribeChamp/img_05.jpg",
+          "Sports/Media/AbnerUribeChamp/uribe-01-front.jpg",
+          "Sports/Media/AbnerUribeChamp/uribe-02-angle.jpg",
+          "Sports/Media/AbnerUribeChamp/uribe-03-opposite-angle.jpg",
+          "Sports/Media/AbnerUribeChamp/uribe-04-back.jpg",
           "Sports/Media/AbnerUribeChamp/video.mp4"
         ],
         "displayName": "Abner Uribe Championship Fan LED Light Box Sign",
@@ -2345,8 +2606,13 @@
         "name": "HaroRacing",
         "file": "Sports/HaroRacing.3mf",
         "media": [
-          "Sports/Media/HaroRacing/3mf-preview.png"
+          "Sports/Media/HaroRacing/print-20260416_142548.jpg",
+          "Sports/Media/HaroRacing/print-20260416_142552.jpg",
+          "Sports/Media/HaroRacing/print-20260416_142557.jpg",
+          "Sports/Media/HaroRacing/print-20260416_142604.jpg",
+          "Sports/Media/HaroRacing/print-20260416_142612.jpg"
         ],
+        "coverImage": "Sports/Media/HaroRacing/print-20260416_142552.jpg",
         "displayName": "Haro Racing Fan LED Light Box Sign"
       },
       {
@@ -2379,6 +2645,7 @@
       },
       {
         "name": "Lions",
+        "coverImage": "Sports/Media/Lions/bb0c925f-d0e4-4014-b435-7c3c7288a239.jpg",
         "file": "Sports/Lions.3mf",
         "media": [
           "Sports/Media/Lions/07361290-d86c-4676-bc5a-67cf91e3f2d6.jpg",
@@ -2396,6 +2663,7 @@
       },
       {
         "name": "Michigan Wolverines",
+        "holdFromStore": true,
         "file": "Sports/Michigan Wolverines.3mf",
         "media": [
           "Sports/Media/Michigan Wolverines/3mf-preview.png",
@@ -2413,8 +2681,13 @@
         "name": "Mongoose",
         "file": "Sports/Mongoose.3mf",
         "media": [
-          "Sports/Media/Mongoose/3mf-preview.png"
+          "Sports/Media/Mongoose/print-20260416_142339.jpg",
+          "Sports/Media/Mongoose/print-20260416_142344.jpg",
+          "Sports/Media/Mongoose/print-20260416_142351.jpg",
+          "Sports/Media/Mongoose/print-20260416_142359.jpg",
+          "Sports/Media/Mongoose/print-20260416_142407.jpg"
         ],
+        "coverImage": "Sports/Media/Mongoose/print-20260416_142344.jpg",
         "displayName": "Mongoose Fan LED Light Box Sign"
       },
       {
@@ -2442,6 +2715,7 @@
       },
       {
         "name": "Ohio State Buckeyes",
+        "holdFromStore": true,
         "file": "Sports/Ohio State Buckeyes.3mf",
         "media": [
           "Sports/Media/Ohio State Buckeyes/3mf-preview.png",
@@ -2451,6 +2725,7 @@
       },
       {
         "name": "OSU Football Helmet",
+        "holdFromStore": true,
         "file": "Sports/OSU Football Helmet.3mf",
         "media": [
           "Sports/Media/OSU Football Helmet/3mf-preview.png",
@@ -2460,6 +2735,7 @@
       },
       {
         "name": "OSU Helmet Angled",
+        "holdFromStore": true,
         "file": "Sports/OSU Helmet Angled.3mf",
         "media": [
           "Sports/Media/OSU Helmet Angled/3mf-preview.png",
@@ -2517,8 +2793,14 @@
         "name": "PackersNameNg",
         "file": "Sports/PackersNameNg.3mf",
         "media": [
-          "Sports/Media/PackersNameNg/3mf-preview.png"
+          "Sports/Media/PackersNameNg/print-20261014_110131.jpg",
+          "Sports/Media/PackersNameNg/print-20261014_110141.jpg",
+          "Sports/Media/PackersNameNg/print-20261014_110144.jpg",
+          "Sports/Media/PackersNameNg/print-20261014_110148.jpg",
+          "Sports/Media/PackersNameNg/print-20261014_110151.jpg",
+          "Sports/Media/PackersNameNg/20261014_110207.mp4"
         ],
+        "coverImage": "Sports/Media/PackersNameNg/print-20261014_110141.jpg",
         "displayName": "Packers Name Ng Fan LED Light Box Sign"
       },
       {
@@ -2563,7 +2845,15 @@
         "name": "Steelers_Aron_Rodgers",
         "displayName": "Steelers Aron Rodgers Fan LED Light Box Sign",
         "file": "Sports/Steelers_Aron_Rodgers.3mf",
-        "media": []
+        "media": [
+          "Sports/Media/Steelers_Aron_Rodgers/print-20260919_091708.jpg",
+          "Sports/Media/Steelers_Aron_Rodgers/print-20260919_091714.jpg",
+          "Sports/Media/Steelers_Aron_Rodgers/print-20260919_091720.jpg",
+          "Sports/Media/Steelers_Aron_Rodgers/print-20260919_091725.jpg",
+          "Sports/Media/Steelers_Aron_Rodgers/print-20260919_091731.jpg",
+          "Sports/Media/Steelers_Aron_Rodgers/print-20260919_091740.jpg"
+        ],
+        "coverImage": "Sports/Media/Steelers_Aron_Rodgers/print-20260919_091714.jpg"
       },
       {
         "name": "TimberRattlers",
@@ -2674,6 +2964,20 @@
         "displayName": "The Miz Brewers World Series Fan LED Light Box Sign"
       },
       {
+        "name": "William Contreras Catcher",
+        "file": "Sports/ContrerasCampion.3mf",
+        "displayName": "William Contreras Catcher LED Light Box",
+        "price": 30,
+        "sizeInches": 9.8,
+        "description": "A 3D-printed LED light box featuring William Contreras in his catching gear against a Wisconsin outline. The blue-and-gold fan design includes a fantasy 2026 championship graphic.",
+        "media": [
+          "Sports/Media/ContrerasCampion/contreras-catcher-01-front.jpg",
+          "Sports/Media/ContrerasCampion/contreras-catcher-02-left-angle.jpg",
+          "Sports/Media/ContrerasCampion/contreras-catcher-03-right-angle.jpg",
+          "Sports/Media/ContrerasCampion/contreras-catcher-04-back.jpg"
+        ]
+      },
+      {
         "name": "WilliamContrerasWorldSeries",
         "file": "Sports/WilliamContrerasWorldSeries.3mf",
         "media": [
@@ -2689,12 +2993,76 @@
         "name": "WHiteSox",
         "file": "Sports/WHiteSox.3mf",
         "media": [
-          "Sports/Media/WHiteSox/3mf-preview.png"
+          "Sports/Media/WHiteSox/print-20260512_171519.jpg",
+          "Sports/Media/WHiteSox/print-20260512_171523.jpg",
+          "Sports/Media/WHiteSox/print-20260512_171527.jpg",
+          "Sports/Media/WHiteSox/print-20260512_171531.jpg",
+          "Sports/Media/WHiteSox/print-20260512_171539.jpg",
+          "Sports/Media/WHiteSox/print-20260512_171544.jpg",
+          "Sports/Media/WHiteSox/print-20260512_171547.jpg"
         ],
+        "coverImage": "Sports/Media/WHiteSox/print-20260512_171523.jpg",
         "displayName": "W Hite Sox Fan LED Light Box Sign"
       },
       {
+        "name": "Cooper Pratt Brewers",
+        "file": "Sports/CooperPratt.3mf",
+        "displayName": "Cooper Pratt Brewers LED Light Box",
+        "price": 30,
+        "sizeInches": 9.8,
+        "description": "A freestanding blue-and-gold LED light box featuring Cooper Pratt at bat against a Wisconsin outline. About 9.8 inches tall, USB powered, and made to order in Neenah, Wisconsin.",
+        "media": [
+          "Sports/Media/CooperPratt/cooper-pratt-01-front.jpg",
+          "Sports/Media/CooperPratt/cooper-pratt-02-angle.jpg",
+          "Sports/Media/CooperPratt/cooper-pratt-03-opposite-angle.jpg",
+          "Sports/Media/CooperPratt/cooper-pratt-04-front-low-light.jpg",
+          "Sports/Media/CooperPratt/cooper-pratt-05-back.jpg"
+        ]
+      },
+      {
+        "name": "Ryne Sandberg Cubs",
+        "file": "Sports/RyneSandBergCubs.3mf",
+        "displayName": "Ryne Sandberg Chicago Cubs LED Light Box",
+        "price": 30,
+        "sizeInches": 9.8,
+        "description": "A freestanding LED light box featuring Ryne Sandberg at bat in a Chicago Cubs No. 23 jersey. About 9.8 inches tall, USB powered, and made to order in Neenah, Wisconsin.",
+        "media": [
+          "Sports/Media/RyneSandBergCubs/sandberg-01-front.jpg",
+          "Sports/Media/RyneSandBergCubs/sandberg-02-angle.jpg",
+          "Sports/Media/RyneSandBergCubs/sandberg-03-opposite-angle.jpg",
+          "Sports/Media/RyneSandBergCubs/sandberg-04-back.jpg"
+        ]
+      },
+      {
+        "name": "Big Brew 12 Inch",
+        "file": "Sports/BigBrew.3mf",
+        "displayName": "Big Brew 12-Inch Brewers LED Light Box",
+        "price": 40,
+        "sizeInches": 12.4,
+        "description": "The large Wisconsin-shaped Brewers light box, about 12.4 inches at the largest dimension, with an illuminated face and glowing side band. USB powered with color-changing LEDs and a remote. Made to order in Neenah, Wisconsin.",
+        "media": [
+          "Sports/Media/BigBrew/big-brew-01-front.jpg",
+          "Sports/Media/BigBrew/big-brew-02-right-angle.jpg",
+          "Sports/Media/BigBrew/big-brew-03-left-angle.jpg",
+          "Sports/Media/BigBrew/big-brew-04-back.jpg"
+        ]
+      },
+      {
+        "name": "Brewers Trophy 12 Inch",
+        "holdFromStore": true,
+        "file": "Sports/BrewTrophyA2l.3mf",
+        "displayName": "Brewers Trophy 12-Inch LED Light Box",
+        "price": 40,
+        "sizeInches": 12.6,
+        "description": "A blue-and-gold Brewers trophy light box with a freestanding base. This large version measures about 12.6 inches at the largest dimension; the gallery shows the trophy design. USB powered, with a remote for changing the LED colors.",
+        "media": [
+          "Sports/Media/BrewTrophy/brewers-trophy-01-front.jpg",
+          "Sports/Media/BrewTrophy/brewers-trophy-02-angle.jpg"
+        ]
+      },
+      {
         "name": "WiBrewers",
+        "coverImage": "Sports/Media/WiBrewers/img_05.jpg",
         "file": "Sports/WiBrewers.3mf",
         "media": [
           "Sports/Media/WiBrewers/img_01.jpg",
@@ -2751,7 +3119,12 @@
         "name": "WisconsinProSportsMachup",
         "file": "Sports/WisconsinProSportsMachup.3mf",
         "media": [
-          "Sports/Media/WisconsinProSportsMachup/3mf-preview.png"
+          "Sports/Media/WisconsinProSportsMachup/wisconsin-pro-sports-light-01.jpg",
+          "Sports/Media/WisconsinProSportsMachup/wisconsin-pro-sports-light-02.jpg",
+          "Sports/Media/WisconsinProSportsMachup/wisconsin-pro-sports-light-03.jpg",
+          "Sports/Media/WisconsinProSportsMachup/wisconsin-pro-sports-light-04.jpg",
+          "Sports/Media/WisconsinProSportsMachup/wisconsin-pro-sports-light-05.jpg",
+          "Sports/Media/WisconsinProSportsMachup/Wisconsin Pro Sports video.mp4"
         ],
         "displayName": "Wisconsin Pro Sports Machup Fan LED Light Box Sign"
       }

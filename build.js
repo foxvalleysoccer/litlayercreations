@@ -38,6 +38,16 @@ const EXCLUDED_PRODUCT_NAMES = new Set([
   'Bucks Square'
 ]);
 
+const LEGACY_PRODUCT_PATHS = {
+  'customrequests-kimberly-papermakers': 'customrequests-kimberlypapermakers',
+  'customrequests-neenah-volleyball': 'customrequests-neenahvolleyball',
+  'pop-culture-chucky': 'halloween-chucky',
+  'sports-dallas-cowboys-star': 'sports-cowboystar',
+  'sports-brice-turang-world-series': 'sports-briceturangworldseries',
+  'sports-the-miz-world-series': 'sports-themiz',
+  'sports-william-contreras-world-series': 'sports-williamcontrerasworldseries'
+};
+
 const catalog = JSON.parse(fs.readFileSync('catalog.json', 'utf8'))
   .map(category => ({
     ...category,
@@ -94,10 +104,6 @@ function getProductPath(category, name) {
   return `products/${getSlug(category, name)}.html`;
 }
 
-function fileExists(relPath) {
-  return fs.existsSync(path.join(__dirname, relPath.replace(/\//g, path.sep)));
-}
-
 function resolveActualRelativePath(relPath) {
   const parts = relPath.replace(/\\/g, '/').split('/').filter(Boolean);
   let absPath = __dirname;
@@ -120,31 +126,7 @@ function resolveActualRelativePath(relPath) {
   return resolved.join('/');
 }
 
-function getEmbeddedPreviewPath(item) {
-  if (!item.file) return null;
-
-  const filePath = item.file.replace(/\\/g, '/');
-  const slash = filePath.lastIndexOf('/');
-  if (slash === -1) return null;
-
-  const categoryDir = filePath.slice(0, slash);
-  const modelName = path.posix.basename(filePath, path.posix.extname(filePath));
-  const candidates = [
-    `${categoryDir}/media/${modelName}/3mf-preview.png`,
-    `${categoryDir}/Media/${modelName}/3mf-preview.png`
-  ];
-
-  for (const candidate of candidates) {
-    const resolved = resolveActualRelativePath(candidate);
-    if (resolved) {
-      return resolved;
-    }
-  }
-
-  return null;
-}
-
-function scoreMedia(src, embeddedPreview) {
+function scoreMedia(src) {
   const lower = src.toLowerCase();
   const isVideo = lower.endsWith('.mp4');
   if (isVideo) return -1000;
@@ -167,27 +149,35 @@ function scoreMedia(src, embeddedPreview) {
   return score;
 }
 
+function isProductPhoto(src) {
+  const name = path.posix.basename(src);
+  return /\.(jpe?g|webp|png)$/i.test(name)
+    && !/(?:preview|render|mockup|chatgpt|screenshot|generated|thumbnail|artwork)/i.test(name)
+    && !/^OSU Helmet Angled Light\.png$/i.test(name);
+}
+
+const publicMediaCache = new Map();
 function getResolvedMedia(item) {
-  const embeddedPreview = getEmbeddedPreviewPath(item);
-  const combined = [];
-  const seen = new Set();
-  const explicitMedia = item.media || [];
-  const hasExplicitImages = explicitMedia.some(src => !src.toLowerCase().endsWith('.mp4'));
-
-  explicitMedia.forEach(src => {
-    if (!seen.has(src)) {
-      combined.push(src);
-      seen.add(src);
+  if (!publicMediaCache.has(item)) {
+    const gallery = (item.media || []).filter(src => isProductPhoto(src) || /\.mp4$/i.test(src));
+    const resolved = gallery.map(resolveActualRelativePath);
+    const media = item.holdFromStore || resolved.some(src => !src) || !gallery.some(isProductPhoto)
+      ? []
+      : [...new Set(resolved)].sort((a, b) => scoreMedia(b) - scoreMedia(a));
+    const cover = item.coverImage && resolveActualRelativePath(item.coverImage);
+    if (cover && media.includes(cover) && isProductPhoto(cover)) {
+      media.splice(media.indexOf(cover), 1);
+      media.unshift(cover);
     }
-  });
-
-  // Use the embedded 3MF preview as a fallback when a product has no real images yet.
-  if (embeddedPreview && !hasExplicitImages && !seen.has(embeddedPreview)) {
-    combined.push(embeddedPreview);
-    seen.add(embeddedPreview);
+    publicMediaCache.set(item, media);
   }
+  return publicMediaCache.get(item);
+}
 
-  return combined.sort((a, b) => scoreMedia(b, embeddedPreview) - scoreMedia(a, embeddedPreview));
+function publicDescription(item, displayName, category) {
+  return item.description || (item.showcaseOnly
+    ? 'A finished custom light box from Lit Layer Creations in Neenah, Wisconsin.'
+    : generateDescription(displayName, category, item.sizeInches));
 }
 
 function paypalBuyNowButton(itemName, btnClass, price = DEFAULT_PRICE) {
@@ -195,18 +185,18 @@ function paypalBuyNowButton(itemName, btnClass, price = DEFAULT_PRICE) {
  return `<button type="button" class="${btnClass || 'btn btn-paypal'}" data-cart-item="${data}">Add to Cart</button>`;
 }
 
-function featureListHtml() {
+function featureListHtml(sizeInches = 9) {
   return `<ul class="feature-list">
-        <li class="fl-size">📏 About 9" at the largest dimension</li>
+        <li class="fl-size">📏 About ${sizeInches}" at the largest dimension</li>
         <li class="fl-usb">🔌 USB powered</li>
         <li class="fl-remote">📡 Full remote control</li>
         <li class="fl-fade">🌈 Smooth fade effects</li>
       </ul>`;
 }
 
-function generateDescription(name, category) {
+function generateDescription(name, category, sizeInches = 9) {
   const cat = category.toLowerCase().replace(/\s+/g, '');
-  const suffix = 'About 9 inches at the largest dimension. USB powered with full remote control — color-changing LEDs and smooth fade effects. Made to order in Neenah, Wisconsin. Ships nationwide.';
+  const suffix = `About ${sizeInches} inches at the largest dimension. USB powered with full remote control — color-changing LEDs and smooth fade effects. Made to order in Neenah, Wisconsin. Ships nationwide.`;
   const map = {
     automotive:     `Custom 3D-printed ${name}. ${suffix}`,
     sports:         `Custom 3D-printed ${name}. Show your team pride with this handcrafted display. ${suffix}`,
@@ -469,8 +459,9 @@ function generateProductPage(item, category) {
   const slug       = getSlug(category, item.name);
   const pageUrl    = `${BASE_URL}/products/${slug}.html`;
   const displayName = getDisplayName(item, category);
-  const description = item.description || generateDescription(displayName, category);
+  const description = publicDescription(item, displayName, category);
   const productPrice = item.price || DEFAULT_PRICE;
+  const showcase = item.showcaseOnly === true;
   const catSlug    = toSlug(category);
   const arModel = item.arModel || '';
 
@@ -524,7 +515,7 @@ function generateProductPage(item, category) {
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
-${analyticsHtml({item_id: slug, item_name: displayName, item_category: category, price: Number(productPrice)})}
+${analyticsHtml(showcase ? undefined : {item_id: slug, item_name: displayName, item_category: category, price: Number(productPrice)})}
 <script src="../cart.js?v=2" defer></script>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -533,7 +524,7 @@ ${analyticsHtml({item_id: slug, item_name: displayName, item_category: category,
 <link rel="canonical" href="${pageUrl}" />
 
 <!-- Open Graph -->
-<meta property="og:type" content="product" />
+<meta property="og:type" content="${showcase ? 'website' : 'product'}" />
 <meta property="og:url" content="${pageUrl}" />
 <meta property="og:title" content="${displayName} – Lit Layer Creations" />
 <meta property="og:description" content="${description}" />
@@ -547,7 +538,7 @@ ${analyticsHtml({item_id: slug, item_name: displayName, item_category: category,
 <meta name="twitter:image" content="${ogImage}" />
 ${arScript}
 
-<!-- Structured Data: Product -->
+${showcase ? '' : `<!-- Structured Data: Product -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -576,6 +567,7 @@ ${arScript}
 }
 </script>
 
+`}
 <!-- Breadcrumb -->
 <script type="application/ld+json">
 {
@@ -631,8 +623,8 @@ ${productPageStyles}
     <h2>${displayName}</h2>
     <p>${description}</p>
     ${arHtml}
-    ${featureListHtml()}
-    <div class="price">$${productPrice}.00 <span style="font-size:14px;color:#aaa;">Shipping: $10 per order; free with 4+ lights</span></div>
+    ${featureListHtml(item.sizeInches)}
+    ${showcase ? '<p class="shipping-note">Custom project showcase. Not for sale.</p>' : `<div class="price">$${productPrice}.00 <span style="font-size:14px;color:#aaa;">Shipping: $10 per order; free with 4+ lights</span></div>
 
     <div class="cta-buttons">
       ${paypalBuyNowButton(displayName, undefined, productPrice)}
@@ -641,7 +633,7 @@ ${productPageStyles}
 
     <p class="shipping-note">
       Local pickup available in Neenah, WI · Ships nationwide
-    </p>
+    </p>`}
   </div>
 </div>
 
@@ -672,13 +664,13 @@ function generateIndex() {
     const catSlug = toSlug(cat.category);
     let itemsHtml = '';
 
-    cat.items.filter(item => getResolvedMedia(item).some(m => !m.endsWith('.mp4'))).forEach(item => {
+    cat.items.filter(item => getResolvedMedia(item).some(isProductPhoto)).forEach(item => {
       const productPath = getProductPath(cat.category, item.name);
       const displayName = getDisplayName(item, cat.category);
-      const description = item.description || generateDescription(displayName, cat.category);
+      const description = publicDescription(item, displayName, cat.category);
       const productPrice = item.price || DEFAULT_PRICE;
       const allMedia = getResolvedMedia(item);
-      const cover=allMedia.find(src=>!src.endsWith('.mp4'));
+      const cover = allMedia.find(isProductPhoto);
       const mediaClass='media';
       const mediaHtml=cover ? `<img data-src="${cover}" alt="${displayName}" width="160" height="160" loading="lazy" decoding="async">` : '';
 
@@ -686,17 +678,18 @@ function generateIndex() {
       <div class="card">
         <h3>${displayName}</h3>
         <p>${description}</p>
-        <div class="card-price">$${productPrice}.00</div>
+        ${item.showcaseOnly ? '<div class="card-price">Showcase only</div>' : `<div class="card-price">$${productPrice}.00</div>`}
         <div class="${mediaClass}">${mediaHtml}
         </div>
         <div class="card-footer">
           <a href="${productPath}" class="btn">View Details</a>
           ${item.arModel ? `<a href="${productPath}#ar-preview" class="btn">View In Room</a>` : ''}
-          ${paypalBuyNowButton(displayName, 'btn btn-paypal', productPrice)}
+          ${item.showcaseOnly ? '' : paypalBuyNowButton(displayName, 'btn btn-paypal', productPrice)}
         </div>
       </div>`;
     });
 
+    if (!itemsHtml) return;
     catalogHtml += `
   <section class="category collapsed" id="${catSlug}">
     <h2><button type="button" class="category-toggle" aria-expanded="false">${cat.category}</button></h2>
@@ -898,14 +891,14 @@ catalog.forEach(cat => {
   // Skip utility/internal categories from getting public pages
   const skip = ['Old Labels'].includes(cat.category);
 
-  cat.items.filter(item => getResolvedMedia(item).some(m => !m.endsWith('.mp4'))).forEach(item => {
+  cat.items.filter(item => getResolvedMedia(item).some(isProductPhoto)).forEach(item => {
     productSlugs.push({ category: cat.category, name: item.name });
 
     if (!skip) {
       const html     = generateProductPage(item, cat.category);
       const slug     = getSlug(cat.category, item.name);
       const filePath = path.join(PRODUCTS_DIR, `${slug}.html`);
-      fs.writeFileSync(filePath, html, 'utf8');
+      fs.writeFileSync(filePath, html.replace(/[ \t]+$/gm, ''), 'utf8');
       generatedProductFiles.add(`${slug}.html`);
       pageCount++;
     } else {
@@ -916,12 +909,26 @@ catalog.forEach(cat => {
 
 console.log(`✅ Generated ${pageCount} product pages (${skippedCount} internal items skipped)`);
 
+for (const [oldSlug, newSlug] of Object.entries(LEGACY_PRODUCT_PATHS)) {
+  if (!generatedProductFiles.has(`${newSlug}.html`)) continue;
+  const file = `${oldSlug}.html`;
+  if (generatedProductFiles.has(file)) continue;
+  const target = `${newSlug}.html`;
+  fs.writeFileSync(path.join(PRODUCTS_DIR, file), `<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta http-equiv="refresh" content="0;url=${target}">
+<link rel="canonical" href="${BASE_URL}/products/${target}">
+<title>Page moved</title></head>
+<body><a href="${target}">Open the product page</a></body></html>`, 'utf8');
+  generatedProductFiles.add(file);
+}
+
 fs.readdirSync(PRODUCTS_DIR)
   .filter(file => file.endsWith('.html') && !generatedProductFiles.has(file))
   .forEach(file => fs.unlinkSync(path.join(PRODUCTS_DIR, file)));
 
 // Generate index.html
-const indexHtml = generateIndex();
+const indexHtml = generateIndex().replace(/[ \t]+$/gm, '');
 fs.writeFileSync(path.join(__dirname, 'index.html'), indexHtml, 'utf8');
 console.log('✅ Generated index.html (fully static, no JS fetch)');
 
