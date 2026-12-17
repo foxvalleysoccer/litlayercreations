@@ -2576,6 +2576,19 @@
       },
       {
 
+        "name": "Christian Watson Lambeau",
+        "displayName": "Christian Watson Packers LED Light Box",
+        "price": 30,
+        "description": "A freestanding 3D-printed LED light box featuring Green Bay Packers No. 9 Christian Watson carrying the football in front of Lambeau Field. USB powered and made to order in Neenah, Wisconsin.",
+        "coverImage": "Sports/Media/ChristianWatson/christian-watson-01-front.jpg",
+        "media": [
+          "Sports/Media/ChristianWatson/christian-watson-01-front.jpg",
+          "Sports/Media/ChristianWatson/christian-watson-02-angle.jpg",
+          "Sports/Media/ChristianWatson/christian-watson-03-opposite-angle.jpg",
+          "Sports/Media/ChristianWatson/christian-watson-04-back.jpg"
+        ]
+      },
+      {
         "name": "Jackson Chourio Brewers",
         "file": "Sports/JacksonChourio.3mf",
         "displayName": "Jackson Chourio Brewers Fan LED Light Box",
