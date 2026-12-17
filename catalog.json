@@ -3034,6 +3034,19 @@
         ]
       },
       {
+        "name": "Sal Frelick Brewers",
+        "displayName": "Sal Frelick Brewers LED Light Box",
+        "price": 30,
+        "description": "A freestanding 3D-printed LED light box featuring Milwaukee Brewers No. 10 Sal Frelick at bat against a Wisconsin outline, with 2026 World Series Champions lettering. USB powered and made to order in Neenah, Wisconsin.",
+        "coverImage": "Sports/Media/SalFrelick/sal-frelick-01-front.jpg",
+        "media": [
+          "Sports/Media/SalFrelick/sal-frelick-01-front.jpg",
+          "Sports/Media/SalFrelick/sal-frelick-02-angle.jpg",
+          "Sports/Media/SalFrelick/sal-frelick-03-opposite-angle.jpg",
+          "Sports/Media/SalFrelick/sal-frelick-04-back.jpg"
+        ]
+      },
+      {
         "name": "Big Brew 12 Inch",
         "file": "Sports/BigBrew.3mf",
         "displayName": "Big Brew 12-Inch Brewers LED Light Box",
